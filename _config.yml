@@ -1,6 +1,6 @@
 title: "Xusheng Zhu | 6G Wireless Communications"
 name: "Xusheng Zhu"
-description: "Academic website of Xusheng Zhu, MSCA Postdoctoral Fellow at University College London, working on 6G wireless communications, fluid antennas, intelligent surfaces, spatial modulation, and AI-assisted wireless systems."
+description: "Xusheng Zhu, Marie Skłodowska-Curie Actions Postdoctoral Fellow at University College London."
 url: "https://ycyzjluhx.github.io"
 baseurl: ""
 lang: "en-GB"
@@ -19,5 +19,14 @@ exclude:
   - README.md
   - tests
   - docs
+  # concise homepage: hide every page except the home page
+  - research.md
+  - publications.md
+  - grants.md
+  - service.md
+  - news.md
+  - cv.md
+  - contact.md
+  - _posts
 markdown: kramdown
 permalink: pretty

@@ -17,12 +17,11 @@
             <h1>Xusheng Zhu, Ph.D.</h1>
             <p class="hero-role">{{ page.role }}</p>
             <p class="hero-affiliation">{{ page.affiliation }}</p>
-            <p class="hero-statement">{{ page.research_statement }}</p>
+            {% if page.research_statement %}<p class="hero-statement">{{ page.research_statement }}</p>{% endif %}
             <div class="hero-actions" aria-label="Profile links">
               <a class="button button-primary" href="https://scholar.google.com/citations?user=zwnN_NsAAAAJ&hl=en&oi=ao">Google Scholar</a>
               <a class="button" href="https://orcid.org/0000-0001-8463-0373">ORCID</a>
               <a class="button" href="mailto:xusheng.zhu@ucl.ac.uk">Email</a>
-              <a class="button" href="{{ '/assets/cv/Xusheng_Zhu_CV.pdf' | relative_url }}">Download CV</a>
             </div>
           </div>
         </div>

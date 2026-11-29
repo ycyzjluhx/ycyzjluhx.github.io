@@ -1,16 +1,3 @@
-- title: Home
-  url: /
-- title: Research
-  url: /research/
-- title: Publications
-  url: /publications/
-- title: Grants
-  url: /grants/
-- title: Service
-  url: /service/
-- title: News
-  url: /news/
-- title: CV
-  url: /cv/
-- title: Contact
-  url: /contact/
+# Concise homepage (2026-11-29): only the home page is shown.
+# The removed pages stay in the repo and are excluded in _config.yml.
+[]
