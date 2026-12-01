@@ -3,33 +3,27 @@
   <head>
     {% include head.html %}
   </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    {% include header.html %}
-    <main id="main-content" class="site-main">
-      <section class="hero">
-        <div class="container hero-grid">
-          <div class="hero-photo-wrap">
-            <img class="hero-photo" src="{{ page.profile_image | relative_url }}" alt="Portrait of Xusheng Zhu">
-          </div>
-          <div class="hero-copy">
-            <p class="eyebrow">University College London</p>
-            <h1>Xusheng Zhu, Ph.D.</h1>
-            <p class="hero-role">{{ page.role }}</p>
-            <p class="hero-affiliation">{{ page.affiliation }}</p>
-            {% if page.research_statement %}<p class="hero-statement">{{ page.research_statement }}</p>{% endif %}
-            <div class="hero-actions" aria-label="Profile links">
-              <a class="button button-primary" href="https://scholar.google.com/citations?user=zwnN_NsAAAAJ&hl=en&oi=ao">Google Scholar</a>
-              <a class="button" href="https://orcid.org/0000-0001-8463-0373">ORCID</a>
-              <a class="button" href="mailto:xusheng.zhu@ucl.ac.uk">Email</a>
-            </div>
-          </div>
+  <body class="simple">
+    <main id="main-content" class="simple-main">
+      <section class="intro">
+        <img class="intro-photo" src="{{ page.profile_image | relative_url }}" alt="Portrait of Xusheng Zhu">
+        <div class="intro-text">
+          <h1>Xusheng Zhu</h1>
+          <p class="intro-role">{{ page.role }}</p>
+          <p class="intro-affiliation">{{ page.affiliation }}</p>
+          <p class="intro-links">
+            <a href="https://scholar.google.com/citations?user=zwnN_NsAAAAJ&hl=en&oi=ao">Google Scholar</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://orcid.org/0000-0001-8463-0373">ORCID</a>
+            <span aria-hidden="true">·</span>
+            <a href="mailto:xusheng.zhu@ucl.ac.uk">xusheng.zhu@ucl.ac.uk</a>
+          </p>
         </div>
       </section>
-      <div class="container page-container home-content">
+      <section class="simple-content">
         {{ content }}
-      </div>
+      </section>
     </main>
-    {% include footer.html %}
+    <footer class="simple-footer">&copy; {{ site.time | date: '%Y' }} Xusheng Zhu</footer>
   </body>
 </html>
