@@ -126,8 +126,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.4rem 0; }
 /* ---------- concise single-page home ---------- */
 body.simple { font-family: Georgia, "Times New Roman", serif; font-variant-numeric: lining-nums; font-size: 17px; line-height: 1.7; color: #222; background: #fff; }
 .simple-main { max-width: 760px; margin: 0 auto; padding: 4.5rem 24px 3rem; }
-.intro { display: flex; gap: 2.2rem; align-items: center; }
-.intro-photo { width: 150px; height: 180px; object-fit: cover; object-position: center top; flex: none; }
+.intro { display: flex; gap: 1.8rem; align-items: center; }
+.intro-photo { width: 110px; height: 132px; object-fit: cover; object-position: center top; flex: none; }
 .intro-text h1 { margin: 0 0 .4rem; font-size: 2rem; font-weight: normal; color: #111; letter-spacing: 0; }
 .intro-text p { margin: 0 0 .25rem; }
 .intro-role { color: #222; }
@@ -143,6 +143,6 @@ body.simple a:hover { text-decoration: underline; color: #1a4d80; }
 @media (max-width: 600px) {
   .simple-main { padding-top: 2.5rem; }
   .intro { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
-  .intro-photo { width: 120px; height: 144px; }
+  .intro-photo { width: 96px; height: 115px; }
   .simple-content p { text-align: left; }
 }
