@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  <head>
+    {% include head.html %}
+  </head>
+  <body class="simple">
+    <main id="main-content" class="simple-main article">
+      <p class="back"><a href="{{ '/' | relative_url }}">&larr; Xusheng Zhu</a></p>
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="article-meta">{{ page.subtitle }}</p>{% endif %}
+      <section class="simple-content article-body">
+        {{ content }}
+      </section>
+    </main>
+    <footer class="simple-footer">&copy; {{ site.time | date: '%Y' }} Xusheng Zhu</footer>
+  </body>
+</html>

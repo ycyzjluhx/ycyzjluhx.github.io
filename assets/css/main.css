@@ -146,3 +146,24 @@ body.simple a:hover { text-decoration: underline; color: #1a4d80; }
   .intro-photo { width: 96px; height: 115px; }
   .simple-content p { text-align: left; }
 }
+/* article pages (e.g. project popular-science page) */
+.article .back { margin: 0 0 2rem; font-size: .95rem; }
+.article h1 { margin: 0 0 .6rem; font-size: 1.75rem; font-weight: normal; color: #111; letter-spacing: 0; line-height: 1.35; }
+.article-meta { color: #555; margin: 0; font-size: .95rem; }
+.article-body { margin-top: 2.2rem; }
+.article-body h2 { margin-top: 2.6rem; }
+.article-body h2:first-child { margin-top: 0; }
+.article-body figure { margin: 1.4rem 0; text-align: center; }
+.article-body figure img { display: block; margin: 0 auto; }
+.article-body figcaption { margin-top: .5rem; color: #555; font-size: .9rem; line-height: 1.5; }
+.article-body .note { color: #555; font-size: .92rem; }
+.article-body ol, .article-body ul { padding-left: 1.4rem; }
+.article-body li { margin-bottom: .35rem; }
+.article-body .refs li { font-size: .92rem; text-align: left; }
+.article-body table { border-collapse: collapse; margin: 1rem auto; font-size: .95rem; }
+.article-body th, .article-body td { border-bottom: 1px solid #ddd; padding: .35rem .8rem; text-align: center; }
+.article-body th { border-bottom: 1px solid #999; font-weight: normal; color: #111; }
+.article-body .duo { display: flex; gap: 1rem; align-items: flex-start; }
+.article-body .duo figure { flex: 1; margin: 0; }
+@media (max-width: 600px) { .article-body .duo { flex-direction: column; } }
+.simple-content p + h2 { margin-top: 2.2rem; }
